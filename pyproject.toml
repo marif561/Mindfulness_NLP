@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mbinlp"
+version = "0.1.0"
+description = "Analysis code for a mixed-methods pilot RCT of a web-based mindfulness intervention with NLP"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Fatima Uroosa"}, {name = "Edgardo Manuel Felipe Riverón"}, {name = "Muhammad Arif"},
+  {name = "Grigori Sidorov"}, {name = "Rolando Quintero Tellez"},
+]
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "pyyaml>=6.0"]
+
+[project.optional-dependencies]
+nlp = ["transformers>=4.46", "torch>=2.0", "sentence-transformers>=3.0"]
+figures = ["matplotlib>=3.7"]
+dev = ["pytest>=8", "statsmodels>=0.14"]
+
+[project.urls]
+Preprint = "https://doi.org/10.20944/preprints202612.1436.v1"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

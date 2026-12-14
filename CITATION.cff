@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the preprint."
+title: "A Mixed-Methods Pilot Randomized Controlled Trial of a Web-Based Mindfulness Intervention Among International Students: Integrating Natural Language Processing"
+authors:
+  - family-names: Uroosa
+    given-names: Fatima
+  - family-names: Felipe Riverón
+    given-names: Edgardo Manuel
+  - family-names: Arif
+    given-names: Muhammad
+  - family-names: Sidorov
+    given-names: Grigori
+  - family-names: Quintero Tellez
+    given-names: Rolando
+preferred-citation:
+  type: article
+  title: "A Mixed-Methods Pilot Randomized Controlled Trial of a Web-Based Mindfulness Intervention Among International Students: Integrating Natural Language Processing"
+  authors:
+    - family-names: Uroosa
+      given-names: Fatima
+    - family-names: Felipe Riverón
+      given-names: Edgardo Manuel
+    - family-names: Arif
+      given-names: Muhammad
+    - family-names: Sidorov
+      given-names: Grigori
+    - family-names: Quintero Tellez
+      given-names: Rolando
+  journal: "Preprints"
+  year: 2026
+  doi: "10.20944/preprints202612.1436.v1"

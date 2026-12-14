@@ -1,0 +1,12 @@
+variable,category,mbi,prp,p_printed
+gender,male,14,15,0.256
+gender,female,9,5,0.256
+age,18-25,9,9,0.050
+age,26-30,8,11,0.050
+age,31-35,6,0,0.050
+marital,single,18,19,0.127
+marital,married,5,1,0.127
+education,undergraduate,7,5,0.770
+education,masters,6,6,0.770
+education,phd,9,9,0.770
+education,other,1,0,0.770

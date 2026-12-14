@@ -1,0 +1,58 @@
+# Item keys for the four questionnaires (Section 3.6).
+# Columns in the data are named <scale>_<item number>, e.g. dass_1 ... dass_21.
+#
+# "verified: true" means the key matches the published scoring instructions cited below.
+# Keys marked "verified: false" must be checked against the exact version of the
+# questionnaire you administered; scoring prints a warning while they are unverified.
+
+dass21:
+  verified: true                      # Lovibond and Lovibond (1995)
+  min: 0
+  max: 3
+  score: mean                         # mean item score, 0 to 3, as in the paper
+  subscales:
+    depression: [3, 5, 10, 13, 16, 17, 21]
+    anxiety: [2, 4, 7, 9, 15, 19, 20]
+    stress: [1, 6, 8, 11, 12, 14, 18]
+  reverse: []
+
+scs:
+  verified: true                      # Neff (2003), 26 items
+  min: 1
+  max: 5
+  score: mean
+  subscales:
+    self_kindness: [5, 12, 19, 23, 26]
+    self_judgment: [1, 8, 11, 16, 21]
+    common_humanity: [3, 7, 10, 15]
+    isolation: [4, 13, 18, 25]
+    mindfulness: [9, 14, 17, 22]
+    over_identification: [2, 6, 20, 24]
+  # The paper reverse-scores the three negative subscales so higher means more self-compassion.
+  reverse: [1, 8, 11, 16, 21, 4, 13, 18, 25, 2, 6, 20, 24]
+
+ffmq_sf:
+  verified: false                     # Bohlmeijer et al. (2011); check item order and reverse items
+  min: 1
+  max: 5
+  score: mean
+  subscales:
+    observing: [6, 10, 15, 20]
+    describing: [1, 2, 5, 11, 16]
+    acting_with_awareness: [8, 12, 17, 22, 23]
+    non_judging: [4, 7, 14, 19, 24]
+    non_reactivity: [3, 9, 13, 18, 21]
+  reverse: [4, 7, 8, 11, 12, 14, 16, 17, 19, 22, 23, 24]
+
+whoqol_bref:
+  verified: true                      # WHOQOL Group (1998); domains on the 0-100 scale
+  min: 1
+  max: 5
+  score: whoqol                       # 4 x domain mean, then (score - 4) x 100 / 16
+  subscales:
+    physical: [3, 4, 10, 15, 16, 17, 18]
+    psychological: [5, 6, 7, 11, 19, 26]
+    social: [20, 21, 22]
+    environment: [8, 9, 12, 13, 14, 23, 24, 25]
+    overall: [1, 2]                   # the paper's "QOL Overall"; assumed to be the two general items
+  reverse: [3, 4, 26]

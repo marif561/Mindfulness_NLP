@@ -1,0 +1,13 @@
+{
+  "assessed": 80,
+  "excluded_ineligible": 5,
+  "no_t1_survey": 8,
+  "randomized": {"mbi": 36, "prp": 31},
+  "no_post_data": {"mbi": 13, "prp": 11},
+  "completers": {"mbi": 23, "prp": 20},
+  "retention_percent": 64.2,
+  "female": 14,
+  "single": 37,
+  "worthwhile": {"mbi": [19, 23], "prp": [17, 20]},
+  "sentiment_reference": {"neutral": 34, "negative": 9, "positive": 0}
+}

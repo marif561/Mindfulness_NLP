@@ -1,0 +1,44 @@
+participant_id,group,question,text,reference_label
+S001,MBI,challenges,"During the program my thesis workload felt heavy, and it was hard to keep a routine.",negative
+S002,MBI,challenges,"This semester my sleep routine was disrupted, and it was hard to keep a routine.",negative
+S004,MBI,challenges,"At the start career uncertainty was on my mind, so I joined the sessions when I could.",neutral
+S005,MBI,challenges,"At the start career uncertainty was on my mind, and the breathing exercises helped a little.",neutral
+S007,MBI,challenges,"At the start my thesis workload felt heavy, and the breathing exercises helped a little.",neutral
+S010,MBI,challenges,"This semester exam deadlines kept piling up, and the breathing exercises helped a little.",neutral
+S011,MBI,challenges,"Lately my sleep routine was disrupted, so I joined the sessions when I could.",neutral
+S013,MBI,challenges,"During the program my sleep routine was disrupted, so I joined the sessions when I could.",neutral
+S014,MBI,challenges,"During the program I felt lonely being far from my family, and it was hard to keep a routine.",negative
+S015,MBI,challenges,"This semester my sleep routine was disrupted, and the breathing exercises helped a little.",neutral
+S016,MBI,challenges,"This semester family expectations weighed on me, and the breathing exercises helped a little.",negative
+S017,MBI,challenges,"Lately I worried about my visa and money, and it was hard to keep a routine.",negative
+S018,MBI,challenges,"During the program I felt lonely being far from my family, and it was hard to keep a routine.",negative
+S022,MBI,challenges,"Most weeks my thesis workload felt heavy, but I tried to practice every day.",neutral
+S024,MBI,challenges,"Lately my thesis workload felt heavy, and I am still adjusting.",neutral
+S025,MBI,challenges,"During the program my sleep routine was disrupted, but I tried to practice every day.",neutral
+S026,MBI,challenges,"This semester I felt lonely being far from my family, but I tried to practice every day.",negative
+S028,MBI,challenges,"This semester my thesis workload felt heavy, and I am still adjusting.",neutral
+S029,MBI,challenges,"During the program I worried about my visa and money, so I joined the sessions when I could.",negative
+S032,MBI,challenges,"This semester my sleep routine was disrupted, and the breathing exercises helped a little.",neutral
+S033,MBI,challenges,"Lately I was tired after long classes, and it was hard to keep a routine.",negative
+S034,MBI,challenges,"During the program I felt lonely being far from my family, but I tried to practice every day.",negative
+S035,MBI,challenges,"During the program my sleep routine was disrupted, and I am still adjusting.",neutral
+S037,PRP,challenges,"This semester my sleep routine was disrupted, so I joined the sessions when I could.",neutral
+S038,PRP,challenges,"This semester career uncertainty was on my mind, so I joined the sessions when I could.",neutral
+S039,PRP,challenges,"This semester exam deadlines kept piling up, and it was hard to keep a routine.",negative
+S043,PRP,challenges,"Lately career uncertainty was on my mind, and the breathing exercises helped a little.",neutral
+S044,PRP,challenges,"At the start my thesis workload felt heavy, so I joined the sessions when I could.",neutral
+S046,PRP,challenges,"This semester career uncertainty was on my mind, and it was hard to keep a routine.",negative
+S048,PRP,challenges,"Lately I was tired after long classes, but I tried to practice every day.",neutral
+S050,PRP,challenges,"During the program career uncertainty was on my mind, so I joined the sessions when I could.",neutral
+S052,PRP,challenges,"Lately I was tired after long classes, and the breathing exercises helped a little.",neutral
+S053,PRP,challenges,"At the start I felt lonely being far from my family, and the breathing exercises helped a little.",negative
+S055,PRP,challenges,"During the program I worried about my visa and money, and it was hard to keep a routine.",negative
+S056,PRP,challenges,"Lately career uncertainty was on my mind, and the breathing exercises helped a little.",neutral
+S057,PRP,challenges,"Most weeks exam deadlines kept piling up, so I joined the sessions when I could.",neutral
+S059,PRP,challenges,"During the program I was tired after long classes, so I joined the sessions when I could.",neutral
+S060,PRP,challenges,"This semester career uncertainty was on my mind, and it was hard to keep a routine.",negative
+S063,PRP,challenges,"This semester my sleep routine was disrupted, so I joined the sessions when I could.",neutral
+S064,PRP,challenges,"Most weeks my sleep routine was disrupted, and I am still adjusting.",neutral
+S065,PRP,challenges,"Lately exam deadlines kept piling up, and I am still adjusting.",neutral
+S066,PRP,challenges,"This semester career uncertainty was on my mind, and the breathing exercises helped a little.",neutral
+S067,PRP,challenges,"This semester exam deadlines kept piling up, and it was hard to keep a routine.",negative
